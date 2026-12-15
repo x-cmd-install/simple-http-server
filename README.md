@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,483 · **Forks**: 219 · **Open issues**: 98 · **Contributors**: 26
+- **Stars**: 3,483 · **Forks**: 219 · **Open issues**: 99 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 34 · **Open PRs**: 7 · **Closed issues**: 59 · **Open issues**: 39 · **Commits**: 244
+- **Releases**: 15 · **Merged PRs**: 34 · **Open PRs**: 7 · **Closed issues**: 59 · **Open issues**: 40 · **Commits**: 244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 2 | 0 | 1 | 2 |
-| 360d | 2025-12-19 | 2 | 0 | 2 | 2 | 2 | 8 |
-| last720d | 2024-12-24 | 4 | 4 | 4 | 5 | 5 | 19 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 2 | 0 | 2 | 2 |
+| 360d | 2025-12-20 | 2 | 0 | 2 | 2 | 3 | 8 |
+| last720d | 2024-12-25 | 4 | 4 | 4 | 5 | 6 | 19 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for simple-http-server lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:49:27Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:52:53Z._
