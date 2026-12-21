@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 2 | 0 | 2 | 2 |
-| 360d | 2025-12-25 | 2 | 0 | 2 | 2 | 3 | 8 |
-| last720d | 2024-12-30 | 4 | 4 | 4 | 5 | 6 | 19 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 2 | 0 | 2 | 2 |
+| 360d | 2025-12-26 | 2 | 0 | 2 | 2 | 3 | 8 |
+| last720d | 2024-12-31 | 4 | 4 | 4 | 5 | 6 | 19 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for simple-http-server lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:06:05Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:44:39Z._
